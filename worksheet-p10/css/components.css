@@ -1,0 +1,86 @@
+/* Buttons, cards, accordion, forms, and footer. */
+
+.btn-raven {
+      --bs-btn-color: #fff;
+      --bs-btn-bg: #c83c4c;
+      --bs-btn-border-color: #c83c4c;
+      --bs-btn-hover-color: #fff;
+      --bs-btn-hover-bg: #a92f3d;
+      --bs-btn-hover-border-color: #a92f3d;
+      --bs-btn-focus-shadow-rgb: 237, 76, 92;
+      padding: .78rem 1.2rem;
+      font-weight: 700;
+    }
+
+.btn-outline-raven {
+      --bs-btn-color: var(--ink);
+      --bs-btn-border-color: var(--line);
+      --bs-btn-hover-color: var(--ink);
+      --bs-btn-hover-bg: var(--panel-soft);
+      --bs-btn-hover-border-color: var(--ice);
+      padding: .78rem 1.2rem;
+    }
+
+.archive-card {
+      position: relative;
+      height: 100%;
+      padding: 1.5rem;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 58%), var(--panel);
+      transition: transform .2s ease, border-color .2s ease;
+    }
+
+.archive-card:hover { transform: translateY(-4px); border-color: rgba(169, 212, 220, .52); }
+
+.card-number { color: var(--red); font: .72rem "Courier New", monospace; letter-spacing: .14em; }
+
+.card-rule { width: 2.6rem; height: 2px; margin: 1rem 0; background: var(--red); }
+
+.archive-card h3 { font-size: 1.22rem; font-weight: 700; }
+
+.archive-card p { min-height: 3.3rem; color: var(--muted); font-size: .92rem; }
+
+.card-tag { color: var(--ice); font: .68rem "Courier New", monospace; letter-spacing: .12em; }
+
+.briefing-accordion .accordion-item { border: 1px solid var(--line); border-radius: 0; background: var(--panel); }
+
+.briefing-accordion .accordion-item + .accordion-item { border-top: 0; }
+
+.briefing-accordion .accordion-button { border-radius: 0; color: var(--ink); background: var(--panel); font-weight: 650; }
+
+.briefing-accordion .accordion-button:not(.collapsed) { color: var(--ink); background: var(--panel-soft); box-shadow: none; }
+
+.briefing-accordion .accordion-button::after { filter: brightness(0) invert(1); }
+
+.briefing-accordion .accordion-body { color: var(--muted); }
+
+.note-panel {
+      padding: clamp(1.25rem, 4vw, 2.5rem);
+      border: 1px solid var(--line);
+      background: var(--panel);
+      box-shadow: var(--shadow);
+    }
+
+.form-label { color: var(--ink); font-size: .88rem; font-weight: 650; }
+
+.form-control, .form-select {
+      min-height: 3rem;
+      border-color: var(--line);
+      border-radius: 0;
+      color: var(--ink);
+      background-color: #0d1319;
+    }
+
+.form-control::placeholder { color: #77838d; }
+
+.form-control:focus, .form-select:focus { border-color: var(--ice); color: var(--ink); background-color: #0d1319; box-shadow: 0 0 0 .2rem rgba(169, 212, 220, .14); }
+
+.form-select option { color: var(--ink); background: var(--panel); }
+
+.form-text { color: var(--muted); }
+
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); }
+
+.footer-mark { color: var(--red); font: .7rem "Courier New", monospace; letter-spacing: .13em; }

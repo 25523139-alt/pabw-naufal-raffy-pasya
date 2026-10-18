@@ -1,0 +1,39 @@
+/* Light theme and reduced-motion adjustments. */
+
+body.theme-light .briefing-accordion .accordion-button::after { filter: none; }
+
+body.theme-light {
+      color-scheme: light;
+      --page: #e9edf0;
+      --panel: #f8fafb;
+      --panel-soft: #e1e8ec;
+      --ink: #17212a;
+      --muted: #52616c;
+      --line: rgba(32, 49, 60, .2);
+      --ice: #346d79;
+      --shadow: 0 24px 70px rgba(37, 54, 64, .13);
+      background: radial-gradient(ellipse at 78% 7%, rgba(48, 104, 117, .12), transparent 32rem), var(--page);
+    }
+
+body.theme-light .nav-shell { background: rgba(233, 237, 240, .92); }
+
+body.theme-light .navbar-toggler { border-color: var(--line); }
+
+body.theme-light .navbar-toggler-icon { filter: invert(1); }
+
+body.theme-light .hero-visual { background-color: #dae3e7; }
+
+body.theme-light .form-control, body.theme-light .form-select,
+    body.theme-light .form-control:focus, body.theme-light .form-select:focus { color: var(--ink); background-color: #fff; }
+
+@media (max-width: 575.98px) {
+      .hero-visual { min-height: 330px; }
+      .raven-art { inset: 3rem 3% 2.5rem; width: 94%; height: calc(100% - 5.5rem); }
+      .hero h1 { font-size: clamp(2rem, 10vw, 2.75rem); }
+      .hero-note { font-size: .62rem; letter-spacing: .07em; overflow-wrap: anywhere; }
+      .visual-side { right: 1.35rem; }
+    }
+
+@media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
